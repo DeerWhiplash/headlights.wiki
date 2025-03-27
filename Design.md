@@ -31,4 +31,4 @@
 ## Use-Case
 
 ## Database
-![Database Diagram](https://github.com/DeerWhiplash/headlights/blob/6e6c4641a520aeb9285d8a7da37557360ef30f20/diagrams/DatabaseDiagram.png)
+![Database Diagram](https://github.com/DeerWhiplash/headlights/blob/main/diagrams/DatabaseDiagram.png)
