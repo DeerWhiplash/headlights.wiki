@@ -32,3 +32,6 @@
 
 ## Database
 ![Database Diagram](https://github.com/DeerWhiplash/headlights/blob/main/diagrams/DatabaseDiagram.png)
+
+## Containerisation
+![Project Containerisation Diagram](https://github.com/DeerWhiplash/headlights/blob/main/diagrams/docker.png)
